@@ -1,0 +1,59 @@
+{
+  "title": "Minneapolis Catholic School Shooting — August 27, 2025",
+  "date": "2025-08-27",
+  "location": "Minneapolis, MN",
+  "sections": [
+    {
+      "id": "overview",
+      "label": "Overview",
+      "body": [
+        "On **August 27, 2025**, a shooting occurred around **8:30 a.m.** at **Annunciation Catholic School** in Minneapolis during a back-to-school Mass.",
+        "Context: First week of school; all-school Mass."
+      ],
+      "bullets": [
+        "Location: Church/School of the Annunciation, South Minneapolis",
+        "Event context: First week of school"
+      ]
+    },
+    {
+      "id": "victims",
+      "label": "Victims",
+      "bullets": [
+        "2 children killed (ages 8 and 10)",
+        "17 injured — 14 children and 3 elderly parishioners",
+        "Injured expected to survive following surgery"
+      ]
+    },
+    {
+      "id": "shooter",
+      "label": "Shooter",
+      "body": [
+        "The shooter was identified as **Robin M. Westman**, 23, who died of a self-inflicted gunshot wound."
+      ],
+      "bullets": [
+        "Multiple legally purchased firearms reportedly used",
+        "Investigation exploring domestic terrorism and anti-Catholic hate crime"
+      ]
+    },
+    {
+      "id": "response",
+      "label": "Response",
+      "bullets": [
+        "Statements from local, state, and federal leaders",
+        "Flags ordered at half-staff",
+        "Family reunification & community support resources",
+        "Vigils held across Minneapolis"
+      ]
+    }
+  ],
+  "timeline": [
+    { "time": "8:30 a.m.", "detail": "Shooter opened fire during back-to-school Mass." },
+    { "time": "8:35 a.m.", "detail": "911 calls surge; police dispatched." },
+    { "time": "8:45 a.m.", "detail": "First responders arrive; evacuations begin." },
+    { "time": "9:00 a.m.", "detail": "Shooter confirmed deceased." },
+    { "time": "9:15 a.m.", "detail": "Victims transported to hospitals." },
+    { "time": "10:00 a.m.", "detail": "FBI/ATF assume investigation; evidence recovered." },
+    { "time": "Afternoon", "detail": "Press conferences; flags ordered at half-staff." },
+    { "time": "Evening", "detail": "Community vigils." }
+  ]
+}

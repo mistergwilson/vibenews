@@ -1,0 +1,49 @@
+{
+  "title": "BYD Reports 30% Drop in Q2 Net Income",
+  "date": "2025-08-29",
+  "location": "China / Global Market",
+  "sections": [
+    {
+      "id": "earnings",
+      "label": "Earnings Report",
+      "body": [
+        "Chinese electric vehicle giant BYD posted a **30% year-over-year drop in Q2 net income**, falling to RMB 6.36 billion (~$890 million), missing analysts' expectations."
+      ],
+      "bullets": [
+        "Revenue rose by 14% to RMB 201 billion (~$28.1 billion), but still lagged behind forecasts.",
+        "This is BYD’s first net income decline since Q1 2022."
+      ]
+    },
+    {
+      "id": "market-impact",
+      "label": "Market Impact",
+      "body": [
+        "Tesla has regained the lead in adjusted net income, reporting $1.393 billion for Q2 compared to BYD's $890 million.",
+        "BYD stock dropped approximately 8% to a four-month low following the report, although it's still up 29% year-to-date."
+      ],
+      "bullets": [
+        "Tesla surpasses BYD in adjusted net income.",
+        "Stock declines but maintains strong YTD gains.",
+        "Chinese EV sector awaiting August delivery data on September 1."
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "time": "Q2 (Apr–Jun 2025)",
+      "detail": "BYD reports 30% drop in net income to RMB 6.36 billion."
+    },
+    {
+      "time": "Following report",
+      "detail": "BYD stock falls 8% to four-month low; still up 29% YTD."
+    },
+    {
+      "time": "Q2 comparison",
+      "detail": "Tesla posts $1.393 billion adjusted net income, regains lead."
+    },
+    {
+      "time": "September 1",
+      "detail": "Investor focus shifts to August delivery reports for EV sector guidance."
+    }
+  ]
+}
